@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2026-05-07 00:01:50",
+    "from_amount": 1.0,
+    "from_curr": "USD",
+    "to_amount": 1.0,
+    "to_curr": "USD",
+    "rate": 1.0
+  },
+  {
+    "date": "2026-05-07 00:01:42",
+    "from_amount": 1.0,
+    "from_curr": "USD",
+    "to_amount": 1.0,
+    "to_curr": "USD",
+    "rate": 1.0
+  },
+  {
+    "date": "2026-05-07 00:01:41",
+    "from_amount": 1.0,
+    "from_curr": "USD",
+    "to_amount": 1.0,
+    "to_curr": "USD",
+    "rate": 1.0
+  },
+  {
+    "date": "2026-05-07 00:01:35",
+    "from_amount": 1.0,
+    "from_curr": "KRW",
+    "to_amount": 0.0,
+    "to_curr": "USD",
+    "rate": 0.0007
+  },
+  {
+    "date": "2026-05-07 00:00:55",
+    "from_amount": 10000.0,
+    "from_curr": "KRW",
+    "to_amount": 6.81,
+    "to_curr": "USD",
+    "rate": 0.0007
+  },
+  {
+    "date": "2026-05-07 00:00:50",
+    "from_amount": 10000.0,
+    "from_curr": "KRW",
+    "to_amount": 6.81,
+    "to_curr": "USD",
+    "rate": 0.0007
+  },
+  {
+    "date": "2026-05-07 00:00:34",
+    "from_amount": 50.0,
+    "from_curr": "GBP",
+    "to_amount": 57.91,
+    "to_curr": "EUR",
+    "rate": 1.1582
+  },
+  {
+    "date": "2026-05-07 00:00:27",
+    "from_amount": 50.0,
+    "from_curr": "GBP",
+    "to_amount": 57.91,
+    "to_curr": "EUR",
+    "rate": 1.1582
+  },
+  {
+    "date": "2026-05-07 00:00:14",
+    "from_amount": 1000.0,
+    "from_curr": "JPY",
+    "to_amount": 43.37,
+    "to_curr": "CNY",
+    "rate": 0.0434
+  },
+  {
+    "date": "2026-05-07 00:00:00",
+    "from_amount": 5000.0,
+    "from_curr": "RUB",
+    "to_amount": 66.25,
+    "to_curr": "USD",
+    "rate": 0.0132
+  },
+  {
+    "date": "2026-05-06 23:59:32",
+    "from_amount": 100.0,
+    "from_curr": "EUR",
+    "to_amount": 117.05,
+    "to_curr": "USD",
+    "rate": 1.1705
+  },
+  {
+    "date": "2026-05-06 23:59:21",
+    "from_amount": 100.0,
+    "from_curr": "EUR",
+    "to_amount": 117.05,
+    "to_curr": "USD",
+    "rate": 1.1705
+  },
+  {
+    "date": "2026-05-06 23:59:12",
+    "from_amount": 100.0,
+    "from_curr": "USD",
+    "to_amount": 85.43,
+    "to_curr": "EUR",
+    "rate": 0.8543
+  },
+  {
+    "date": "2026-05-06 23:58:54",
+    "from_amount": 100.0,
+    "from_curr": "USD",
+    "to_amount": 85.43,
+    "to_curr": "EUR",
+    "rate": 0.8543
+  }
+]
